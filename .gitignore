@@ -1,0 +1,24 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]serSettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Builds (regenerate via Tools > TopDownRPG > Build macOS Player)
+[Bb]uilds/
+*.app
+
+# IDE / OS
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+.DS_Store
+
+# Crash reports
+sysinfo.txt
+*.stackdump
