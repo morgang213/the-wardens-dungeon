@@ -555,14 +555,21 @@ namespace TopDownRPG.EditorTools
 
         /// Standalone macOS build (the dungeon scene is the entire game).
         [MenuItem("Tools/TopDownRPG/Build macOS Player")]
-        public static void BuildMacPlayer()
+        public static void BuildMacPlayer() =>
+            BuildPlayer(BuildTarget.StandaloneOSX, "Builds/TopDownRPG.app");
+
+        [MenuItem("Tools/TopDownRPG/Build Windows Player")]
+        public static void BuildWindowsPlayer() =>
+            BuildPlayer(BuildTarget.StandaloneWindows64, "Builds/Windows/TopDownRPG.exe");
+
+        private static void BuildPlayer(BuildTarget target, string outputPath)
         {
             PlayerSettings.productName = "TopDownRPG";
             var report = BuildPipeline.BuildPlayer(new BuildPlayerOptions
             {
                 scenes = new[] { ScenesFolder + "/Dungeon.unity" },
-                locationPathName = "Builds/TopDownRPG.app",
-                target = BuildTarget.StandaloneOSX,
+                locationPathName = outputPath,
+                target = target,
                 options = BuildOptions.None,
             });
             if (report.summary.result != BuildResult.Succeeded)
