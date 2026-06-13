@@ -11,6 +11,12 @@ and patrolling flames, smash pots to fund the shop, bomb open a secret vault for
 legendary gear, claim the boss key, and slay **the Warden** — then defend your spot on
 the local leaderboard.
 
+## Download & play
+
+**[➡️ Get 1.0 for macOS or Windows on the Releases page](https://github.com/morgang213/the-wardens-dungeon/releases/latest)** — no Unity required, just unzip and run.
+
+*Heads up: the builds aren't notarized/signed. On macOS, **right-click the app → Open** the first time to clear Gatekeeper. On Windows, click **More info → Run anyway** on the SmartScreen warning.*
+
 ## Features
 
 - 9-room dungeon: hub, trapped hallways, 4 combat chambers, a hidden vault, and a boss lair
